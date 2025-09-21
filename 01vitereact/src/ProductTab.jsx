@@ -1,13 +1,18 @@
-import Product from "./product";
+import Product from "./product.jsx";
 
-function ProductTab(){
-    // let options = [<li>"Cello"</li>, <li>"pentonic"</li>, <li>"link"</li>]
-    let options = ["cello", "classmate", "pentonic"]
+function ProductTab(){   
+    let styles = {
+        display : "flex",
+        flexWrap : "wrap",
+        justifyContent : "center",
+        alignItems : "center"
+    } 
     return (
-        <div>
-            <Product name = "Copy" price = {70} brand = {options}/>
-            <Product name = "pen" price = {20}/>
-            <Product name = "Book" price = {898}/>
+        <div style = {styles}>
+            <Product title = "Mouse" idx = {0}/>
+            <Product title = "Keyboard" idx = {1}/>
+            <Product title = "Laptop" idx = {2}/>
+            <Product title = "Mobile" idx={3}/>
         </div>
     )
 }
